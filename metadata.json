@@ -1,0 +1,7 @@
+{
+  "name": "PsycheLens - Personality Analyzer",
+  "description": "Reveal your true digital personality. Analyze chat logs for emotions, stress, and traits, then transform your profile with AI image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
